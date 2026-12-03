@@ -1,0 +1,26 @@
+{
+  "name": "waste-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open geospatial intelligence for waste and recycling activity.",
+  "workspaces": [
+    "apps/web",
+    "packages/data-schema"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @waste-atlas/web",
+    "build": "npm run typecheck && npm run build --workspace @waste-atlas/web",
+    "typecheck": "tsc --noEmit",
+    "preview": "npm run preview --workspace @waste-atlas/web"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7"
+  }
+}
